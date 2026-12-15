@@ -33,7 +33,7 @@ const homeTexts = {
             pretitle: "About me",
             title: "Why you should hire me...",
             summary:
-                "I am Angel Danilo Rivera Rojas, a Computer Systems Engineering student and developer passionate about technology, design, and creating digital solutions with real impact.",
+                "I am Angel Danilo Rivera Rojas, a recent Computer Systems Engineering graduate and developer passionate about technology, design, and creating digital solutions with real impact.",
             summary2:
                 "I specialize in web and mobile application development, combining logic, structure, and strong attention to detail in user experience. I am motivated to build projects that not only work well, but also look professional and convey identity.",
             cta: "Send me a message",
@@ -89,7 +89,7 @@ const homeTexts = {
             pretitle: "Acerca de mí",
             title: "La razón por la que deberías contratarme...",
             summary:
-                "Soy Ángel Danilo Rivera Rojas, estudiante de Ingeniería en Sistemas Computacionales y desarrollador apasionado por la tecnología, el diseño y la creación de soluciones digitales con impacto real.",
+                "Soy Ángel Danilo Rivera Rojas, recién egresado de Ingeniería en Sistemas Computacionales y desarrollador apasionado por la tecnología, el diseño y la creación de soluciones digitales con impacto real.",
             summary2:
                 "Me especializo en el desarrollo de aplicaciones web y móviles, combinando lógica, estructura y una fuerte atención al detalle en la experiencia de usuario. Me motiva construir proyectos que no solo funcionen bien, sino que también se vean profesionales y transmitan identidad.",
             cta: "Mandame un mensaje",

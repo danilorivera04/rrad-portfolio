@@ -3,7 +3,8 @@ import DarkModeSwitch from "../../DarkModeSwitch";
 import "./CVToolbar.css";
 
 // Barra superior del CV: mantiene acciones separadas del contenido exportable.
-const CVToolbar = ({ isDarkMode, isGenerating, onToggleDarkMode, onDownloadPDF, language = "en", onLanguageChange }) => {
+const CVToolbar = ({ isDarkMode, onToggleDarkMode, language = "en", onLanguageChange }) => {
+    const filename = language === "es" ? "Angel_Rivera_CV_ES.pdf" : "Angel_Rivera_CV_EN.pdf";
     return (
         <div className="toolbar">
             <a
@@ -49,15 +50,9 @@ const CVToolbar = ({ isDarkMode, isGenerating, onToggleDarkMode, onDownloadPDF, 
                     Volver
                 </Link>
 
-                <button
-                    className={`btn btn-primary ${isGenerating ? "btn-loading" : ""}`}
-                    id="downloadBtn"
-                    onClick={onDownloadPDF}
-                    type="button"
-                    disabled={isGenerating}
-                >
-                    {isGenerating ? (language === "es" ? "Generando..." : "Generating...") : (language === "es" ? "Descargar PDF" : "Download PDF")}
-                </button>
+                <a className="btn btn-primary" id="downloadBtn" href={`/cv-files/${filename}`} download={filename}>
+                    {language === "es" ? "Descargar PDF" : "Download PDF"}
+                </a>
             </div>
         </div>
     );

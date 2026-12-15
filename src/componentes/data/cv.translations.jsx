@@ -40,11 +40,11 @@ export const cvTranslations = {
         personalData: [
             "Date of Birth: 01/11/2004",
             "Nationality: Mexican",
-            "Status: Student",
+            "Status: Recent Graduate",
         ],
         contactLinks,
         profileSummary:
-            "Computer Systems Engineering student, nearing graduation, with a specialization in frontend development and knowledge of software development, databases, and network infrastructure. Experienced in developing web and mobile applications using technologies such as React, TypeScript, JavaScript, HTML, CSS, and Kotlin, as well as integrating backend services and databases using Supabase and Firebase. \n\n I have gained hands-on experience in technical support, computer maintenance, and network administration during my professional internship. I am known for my analytical thinking, problem-solving skills, adaptability, and commitment to continuous learning. I am seeking my first professional opportunity in the technology industry, where I can apply my technical knowledge, contribute to organizational goals, and continue growing professionally.",
+            "Recent Computer Systems Engineering graduate with a specialization in frontend development and knowledge of software development, databases, and network infrastructure. Experienced in developing web and mobile applications using technologies such as React, TypeScript, JavaScript, HTML, CSS, and Kotlin, as well as integrating backend services and databases using Supabase and Firebase. \n\n I have gained hands-on experience in technical support, computer maintenance, and network administration during my professional internship. I am known for my analytical thinking, problem-solving skills, adaptability, and commitment to continuous learning. I am seeking my first professional opportunity in the technology industry, where I can apply my technical knowledge, contribute to organizational goals, and continue growing professionally.",
         experiences: [
             {
                 role: "Freelance Web Developer",
@@ -92,7 +92,6 @@ export const cvTranslations = {
         education: {
             degree: "B.Eng. Computer Systems Engineering",
             school: "Instituto Tecnologico de Ocotlan",
-            year: "Expected 2027",
         },
         technicalSkills: technicalSkills("en"),
         softSkills: [
@@ -141,11 +140,11 @@ export const cvTranslations = {
         personalData: [
             "Fecha de Nacimiento: 01/11/2004",
             "Nacionalidad: Mexicana",
-            "Estado: Estudiante",
+            "Estado: Recién Egresado",
         ],
         contactLinks,
         profileSummary:
-            "Estudiante de Ingeniería en Sistemas Computacionales, próximo a egresar, con especialización en desarrollo frontend y conocimientos en desarrollo de software, bases de datos e infraestructura de redes. Experiencia en el desarrollo de aplicaciones web y móviles utilizando tecnologías como React, TypeScript, JavaScript, HTML, CSS y Kotlin, así como en la integración de servicios backend y bases de datos mediante Supabase y Firebase.\n\nCuento con experiencia práctica en soporte técnico, mantenimiento de equipos y administración de redes adquirida durante mis residencias profesionales. Me caracterizo por mi capacidad de análisis, resolución de problemas, adaptabilidad y aprendizaje continuo. Busco mi primera oportunidad laboral en el sector tecnológico, donde pueda aplicar mis conocimientos y continuar desarrollándome profesionalmente.",
+            "Recién egresado de Ingeniería en Sistemas Computacionales, con especialización en desarrollo frontend y conocimientos en desarrollo de software, bases de datos e infraestructura de redes. Experiencia en el desarrollo de aplicaciones web y móviles utilizando tecnologías como React, TypeScript, JavaScript, HTML, CSS y Kotlin, así como en la integración de servicios backend y bases de datos mediante Supabase y Firebase.\n\nCuento con experiencia práctica en soporte técnico, mantenimiento de equipos y administración de redes adquirida durante mis residencias profesionales. Me caracterizo por mi capacidad de análisis, resolución de problemas, adaptabilidad y aprendizaje continuo. Busco mi primera oportunidad laboral en el sector tecnológico, donde pueda aplicar mis conocimientos y continuar desarrollándome profesionalmente.",
         experiences: [
             {
                 role: "Desarrollador Web Freelance",
@@ -193,7 +192,6 @@ export const cvTranslations = {
         education: {
             degree: "Ingeniería en Sistemas Computacionales",
             school: "Instituto Tecnológico de Ocotlán",
-            year: "Esperado 2027",
         },
         technicalSkills: technicalSkills("es"),
         softSkills: [
