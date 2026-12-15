@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { getTranslation } from './src/componentes/data/cv.translations.jsx'
-import { resumeSections } from './src/componentes/layout/cv/content.js'
+import { cvFilename, resumeSections } from './src/componentes/layout/cv/content.js'
 import { buildCV } from './src/componentes/layout/cv/exportCV.js'
 
 // Genera las mismas descargas en desarrollo y en el sitio estático.
@@ -12,13 +12,16 @@ function cvDownloads() {
     async buildStart() {
       for (const language of ['es', 'en']) {
         const data = getTranslation(language)
-        const pdf = await buildCV(data, resumeSections(data))
-        const fileName = `cv-files/Angel_Rivera_CV_${language.toUpperCase()}.pdf`
-        const source = new Uint8Array(pdf.output('arraybuffer'))
-        if (this.meta.watchMode) {
-          files.set('/' + fileName, source)
-        } else {
-          this.emitFile({ type: 'asset', fileName, source })
+        const sections = resumeSections(data)
+        for (const dark of [false, true]) {
+          const pdf = await buildCV(data, sections, dark)
+          const fileName = `cv-files/${cvFilename(language, dark)}`
+          const source = new Uint8Array(pdf.output('arraybuffer'))
+          if (this.meta.watchMode) {
+            files.set('/' + fileName, source)
+          } else {
+            this.emitFile({ type: 'asset', fileName, source })
+          }
         }
       }
     },

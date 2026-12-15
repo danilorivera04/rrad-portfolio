@@ -24,3 +24,8 @@ export function resumeSections(data) {
         { label: sections.interests, items: [{ list: true, text: interests.join(", ") }] },
     ];
 }
+
+export function cvFilename(language, isDarkMode) {
+    const locale = language === "es" ? "ES" : "EN";
+    return `Angel_Rivera_CV_${locale}${isDarkMode ? "_Dark" : ""}.pdf`;
+}

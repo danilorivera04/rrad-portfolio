@@ -1,10 +1,11 @@
 import { Link } from "react-router-dom";
 import DarkModeSwitch from "../../DarkModeSwitch";
+import { cvFilename } from "./content";
 import "./CVToolbar.css";
 
 // Barra superior del CV: mantiene acciones separadas del contenido exportable.
 const CVToolbar = ({ isDarkMode, onToggleDarkMode, language = "en", onLanguageChange }) => {
-    const filename = language === "es" ? "Angel_Rivera_CV_ES.pdf" : "Angel_Rivera_CV_EN.pdf";
+    const filename = cvFilename(language, isDarkMode);
     return (
         <div className="toolbar">
             <a
